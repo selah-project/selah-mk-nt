@@ -6,7 +6,7 @@ Every word of the Greek New Testament with a gloss in Macedonian: the words of t
 
 | path | what it glosses | chapters | words |
 |---|---|---|---|
-| `sblgnt/` | **the default reading path** — every word of the SBL Greek New Testament | 260 | 137,553 of 137,554 |
+| `sblgnt/` | **the default reading path** — every word of the SBL Greek New Testament | 260 | 137,554 of 137,554 |
 | `tischendorf/` | Tischendorf's 8th edition (1869), one edition's path | 260 | 136,019 of 136,019 |
 | `union/` | **the union of variants** — every reading on the spine that neither path above carries in its verse, glossed in the verse of the witness that carries it | 260 | 23,093 readings in 6,612 verses |
 
